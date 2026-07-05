@@ -1,0 +1,9 @@
+services:
+  nginx:
+    image: sarvankumar95/custom-nginx:v1
+    container_name: custom-nginx
+    ports:
+      - "80:80"
+    volumes:
+      - /var/opt/nginx:/usr/share/nginx/html
+
